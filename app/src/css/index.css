@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+/* optional QoL */
+html { scroll-behavior: smooth; }
+:root { --nav-h: 80px; }
+section { scroll-margin-top: var(--nav-h); }
